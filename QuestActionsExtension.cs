@@ -48,6 +48,8 @@ namespace Game.Mods.QuestActionsExtension
             questMachine.RegisterAction(new PlayerLegalReputeIs(null));
             questMachine.RegisterAction(new PlayerCurrentRegionIs(null));
             questMachine.RegisterAction(new PlayerFactionReputeIs(null));
+            questMachine.RegisterAction(new CurrentDateIs(null));
+            questMachine.RegisterAction(new ExpelPlayerFrom(null));
 
             ConsoleCommandsDatabase.RegisterCommand(ConsoleCommands.InBlockPosition.Name, ConsoleCommands.InBlockPosition.Description, ConsoleCommands.InBlockPosition.Usage, ConsoleCommands.InBlockPosition.Execute);
             ConsoleCommandsDatabase.RegisterCommand(ConsoleCommands.CurrentMapPixel.Name, ConsoleCommands.CurrentMapPixel.Description, ConsoleCommands.CurrentMapPixel.Usage, ConsoleCommands.CurrentMapPixel.Execute);

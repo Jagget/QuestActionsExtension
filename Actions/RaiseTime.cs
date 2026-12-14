@@ -19,7 +19,7 @@ namespace Game.Mods.QuestActionsExtension.Actions
         }
 
         public override string Pattern => @"raise time to (?<hoursTo>\d+):(?<minutesTo>\d+) saying (?<sayingID>\d+)|" +
-                                          @"raise time to (?<hoursTo>\d+):(?<minutesTo>\d+)" +
+                                          @"raise time to (?<hoursTo>\d+):(?<minutesTo>\d+)|" +
                                           @"raise time by (?<hours>\d+):(?<minutes>\d+) saying (?<sayingID>\d+)|" +
                                           @"raise time by (?<hours>\d+):(?<minutes>\d+)";
 
