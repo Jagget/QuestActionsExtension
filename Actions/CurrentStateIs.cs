@@ -34,9 +34,9 @@ namespace Game.Mods.QuestActionsExtension.Actions
                                           "player current-state is (?<ReadyToLevelUp>ready to level up)|" +
                                           "player current-state is (?<Arrested>arrested)|" +
                                           "player current-state is (?<InPrison>in prison)|" +
-                                          "player current-state is (?<IsInBeastForm>in beast form)" +
-                                          "player current-state is (?<Vampire>vampire)" +
-                                          "player current-state is (?<Wereboar>wereboar)" +
+                                          "player current-state is (?<IsInBeastForm>in beast form)|" +
+                                          "player current-state is (?<Vampire>vampire)|" +
+                                          "player current-state is (?<Wereboar>wereboar)|" +
                                           "player current-state is (?<Werewolf>werewolf)";
 
         public override IQuestAction CreateNew(string source, Quest parentQuest)
